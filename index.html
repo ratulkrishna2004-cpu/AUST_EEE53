@@ -3274,11 +3274,11 @@ const facultyDevPanel = document.getElementById('facultyDevPanel');
     // STUDY MATERIALS REDIRECT
     // ============================================================
     (function injectMaterialsRedirect() {
-        const myDriveLink = "https://drive.google.com/drive/folders/14f-4rkGwfu4KZpC_gEWoJwvZ-gyqYVwn?usp=sharing";
+        const myDriveLink = "https://drive.google.com/drive/folders/14f-4rkGwfu4KZpC_gEWoJwvZ-gyqYVwn?usp=drive_link";
         function setupMaterialsClick() {
             document.querySelectorAll("a, button, li").forEach(element => {
                 const text = element.textContent ? element.textContent.trim().toLowerCase() : "";
-                if (text.includes("2.2") && (text.includes("materials") || text.includes("study"))) {
+                if (text.includes("3.1") && (text.includes("materials") || text.includes("study"))) {
                     element.removeAttribute("onclick");
                     element.addEventListener("click", (e) => {
                         e.preventDefault(); e.stopPropagation();
